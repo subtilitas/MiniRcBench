@@ -104,6 +104,11 @@ protocol.
 
 ### Changed
 
+- Video storyboards moved to the private videos repository: the
+  storyboards `minircbench-build` (10 steps, 505.57 s) and
+  `minircbench-features` (12 chapters, 1000.70 s) and their 83 stills of the
+  240 x 320 display, frames of the host suite at commit `2cdf044`, are in
+  its `minircbench/` folder, not in `docs/video/`.
 - `hardware/mechanical/models/` and `renders/` are sorted into the 3
   folders rcbench uses: `pcb/` (3 boards), `casing/` (2 printed parts of
   the case) and `parts/` (the cell and the assembled bench); the 8 renders
@@ -147,12 +152,6 @@ protocol.
 
 ### Added
 
-- `docs/video/`: the storyboards `minircbench-build` (10 steps, 505.57 s)
-  and `minircbench-features` (12 chapters, 1000.70 s) with their 83 stills
-  of the 240 x 320 display, frames of the host suite at commit `2cdf044`.
-  `tools/make_video.py` of the rcbench repository renders a storyboard
-  given by its path and takes its stills from `stills/` beside it
-  ([Videos of the MiniRcBench](docs/video/README.md)).
 - The boot diagnostic, built with `-DBOOT_DIAG=ON` and off by default. Before
   each of the 12 steps of `setup()` up to `uiInit()`, the backlight pin GP16
   blinks the step's number as a plain SIO (single-cycle I/O) output: 150 ms
